@@ -1,5 +1,5 @@
 'use client'
-
+ 
 import { motion } from 'framer-motion'
 import {
   BrainCircuit,
@@ -14,46 +14,46 @@ import {
   MapPin,
 } from 'lucide-react'
 import SectionHeader from '@/components/ui/SectionHeader'
-
+ 
 const stats = [
-  { value: '50M+', label: 'Data Records Analyzed' },
-  { value: '8+', label: 'AI & ML Projects Built' },
-  { value: '60%', label: 'Screening Process Reduced' },
-  { value: '500+', label: 'LeetCode Solved' },
+  { value: '50M+', label: 'Oracle Records Queried' },
+  { value: '300+', label: 'Registered Users on Uttoron' },
+  { value: '92.3%', label: 'SQL Accuracy (1,190 Tests)' },
+  { value: '2–3 min', label: 'Report Time, Down from 5–6 hrs' },
 ]
-
+ 
 const traits = [
   {
     icon: BrainCircuit,
     title: 'LLM & RAG Engineering',
-    desc: 'Building production-grade RAG systems, NL2SQL assistants, semantic search, and LLM-powered enterprise tools.',
+    desc: 'Schema-aware RAG, NL2SQL agents, hybrid LLM routing, Oracle VECTOR search, cross-encoder reranking, and evaluation of LLM-powered enterprise tools.',
   },
   {
     icon: Cpu,
     title: 'Machine Learning',
-    desc: 'Working with classification models, feature engineering, model evaluation, KNN, SVM, Decision Tree, Random Forest, and Gradient Boosting.',
+    desc: 'Classification, feature engineering, and model evaluation with scikit-learn, LightGBM, and PyTorch; a churn model raised AUC from 0.70 to 0.83.',
   },
   {
     icon: Eye,
     title: 'Computer Vision & Research',
-    desc: 'Developing real-world vision systems with YOLOv8, OpenCV, defect detection, facial recognition, CNNs, InvNets, and federated learning research.',
+    desc: 'Vision systems with YOLOv8, OpenCV, and MobileFaceNet for defect detection and facial recognition, plus first-author research on involutional networks and federated learning.',
   },
   {
     icon: Rocket,
     title: 'Full-Stack AI Systems',
-    desc: 'Developing complete AI products with FastAPI, React, automation pipelines, dashboards, authentication, APIs, and deployment-ready workflows.',
+    desc: 'End-to-end AI products with FastAPI, React, async workers, dashboards, authentication, REST APIs, and Docker deployment.',
   },
 ]
-
+ 
 const education = [
   {
-    degree: 'Bachelor of Science in Computer Science and Engineering',
+    degree: 'Bachelor of Science in Computer Science and Engineering · CGPA 3.67 / 4.00',
     institution: 'BRAC University',
     duration: 'July 2020 – January 2025',
     location: 'Dhaka, Bangladesh',
   },
   {
-    degree: 'Higher Secondary School Certificate (HSC)',
+    degree: 'Higher Secondary School Certificate (HSC) · GPA 5.00 / 5.00',
     institution: 'Notre Dame College',
     duration: 'July 2017 – July 2019',
     location: 'Dhaka, Bangladesh',
@@ -65,16 +65,16 @@ const education = [
     location: 'Tangail, Bangladesh',
   },
 ]
-
+ 
 export default function About() {
   return (
     <section id="about" className="section-padding container-wide">
       <SectionHeader
         label="01 / About"
         title="About Me"
-        subtitle="I build practical AI, machine learning, and computer vision systems that turn complex data into reliable, scalable, and useful products."
+        subtitle="I build and deploy practical AI systems, from LLM agents and semantic search to computer vision, that turn complex enterprise data into tools people use every day."
       />
-
+ 
       <div className="grid lg:grid-cols-2 gap-16 items-start">
         {/* Left — zooms in from left */}
         <motion.div
@@ -89,75 +89,79 @@ export default function About() {
             <span className="text-cyan-600 dark:text-cyan-400 font-semibold">
               Ahib Afnan Siam
             </span>
-            , an AI Software Engineer focused on building systems at the
+            , an AI Software Engineer who builds and deploys systems at the
             intersection of{' '}
             <span className="text-purple-600 dark:text-purple-400 font-semibold">
               LLMs, machine learning, computer vision, semantic search
             </span>
             , and enterprise automation.
           </p>
-
+ 
           <p className="text-slate-500 dark:text-slate-400 leading-relaxed text-left">
-            I currently work in the MIS department at PRAN-RFL Group, where I
-            build production-ready AI systems for real business environments.
-            My work includes Uttoron, a natural-language-to-SQL assistant,
-            schema-aware RAG pipelines over 50M+ records, AI-powered
-            recruitment automation, meeting intelligence, and computer
-            vision-based monitoring systems.
+            I work in the MIS department at PRAN-RFL Group, where I joined as
+            an intern in June 2025 and was promoted to Sub-Assistant Manager.
+            I build and deploy AI systems for real business users, including
+            Uttoron, a natural-language-to-SQL agent used by management and
+            sales; Hire360, an AI recruitment platform used by our HR team;
+            MeetOS, a meeting agent used in sales meetings; and Drishty, a
+            facial recognition attendance system.
           </p>
-
+ 
           <p className="text-slate-500 dark:text-slate-400 leading-relaxed text-left">
-            Alongside enterprise AI systems, I have also built machine learning
-            and computer vision projects such as car price prediction, football
-            match result prediction, aluminum defect detection, and facial
-            recognition monitoring. My research interests include federated
-            learning, plant disease classification, CNNs, and Involutional
-            Neural Networks.
+            Alongside enterprise work, I have built machine learning and
+            computer vision projects such as car price prediction, football
+            match result prediction, and aluminum defect detection. My
+            research interests include federated learning, plant disease
+            classification, CNNs, and Involutional Neural Networks, and I am
+            first author of a paper under review at Computers and Electronics
+            in Agriculture.
           </p>
-
+ 
           <p className="text-slate-500 dark:text-slate-400 leading-relaxed text-left">
             I enjoy designing AI products end to end — from data processing,
-            feature engineering, vector search, reranking, and LLM integration
-            to backend APIs, dashboards, authentication, and user-facing
-            workflows that create measurable impact.
+            vector search, reranking, and LLM integration to backend APIs,
+            dashboards, authentication, and user-facing workflows. I like to
+            evaluate them against real data, such as a labeled question set
+            for SQL accuracy and HR&apos;s manual shortlists for candidate
+            ranking.
           </p>
-
+ 
           <div className="flex flex-wrap gap-2 pt-2">
             {[
               'Python',
               'TypeScript',
               'JavaScript',
+              'SQL',
               'FastAPI',
               'React',
               'Next.js',
               'Node.js',
-              'Vite',
               'Tailwind CSS',
-              'Axios',
-              'Laravel',
               'Machine Learning',
-              'Classification',
               'Feature Engineering',
               'Model Evaluation',
-              'KNN',
-              'SVM',
-              'Random Forest',
-              'Gradient Boosting',
+              'Scikit-learn',
+              'LightGBM',
               'PyTorch',
               'OpenCV',
               'YOLOv8',
               'CNNs',
               'Federated Learning',
+              'LLMs',
+              'Prompt Engineering',
+              'LLMOps',
               'RAG',
               'NL2SQL',
+              'AI Agents',
               'Semantic Search',
+              'Vector Search',
               'Oracle VECTOR',
               'ChromaDB',
+              'FAISS',
               'Sentence Transformers',
               'MiniLM',
+              'Ollama',
               'Docker',
-              'Prompt Engineering',
-              'AI Agents',
               'REST APIs',
             ].map((tech) => (
               <span
@@ -168,7 +172,7 @@ export default function About() {
               </span>
             ))}
           </div>
-
+ 
           {/* Profile buttons */}
           <div className="pt-4 grid grid-cols-1 sm:flex sm:flex-wrap gap-3">
             <a
@@ -180,7 +184,7 @@ export default function About() {
               <FileText size={16} />
               View Resume
             </a>
-
+ 
             <a
               href="https://leetcode.com/u/Ahib_Afnan_Siam/"
               target="_blank"
@@ -190,7 +194,7 @@ export default function About() {
               <Code2 size={16} />
               View My LeetCode Profile
             </a>
-
+ 
             <a
               href="https://www.hackerrank.com/profile/ahibafnan99"
               target="_blank"
@@ -202,7 +206,7 @@ export default function About() {
             </a>
           </div>
         </motion.div>
-
+ 
         {/* Right — zooms in from right */}
         <div className="space-y-8">
           <motion.div
@@ -228,14 +232,14 @@ export default function About() {
                 <p className="text-3xl font-bold text-gradient mb-1">
                   {stat.value}
                 </p>
-
+ 
                 <p className="text-slate-500 dark:text-slate-400 text-xs leading-snug max-w-[130px] mx-auto">
                   {stat.label}
                 </p>
               </motion.div>
             ))}
           </motion.div>
-
+ 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {traits.map((trait, i) => (
               <motion.div
@@ -263,7 +267,7 @@ export default function About() {
               </motion.div>
             ))}
           </div>
-
+ 
           {/* Education Card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.88, y: 30 }}
@@ -274,13 +278,13 @@ export default function About() {
           >
             <div className="absolute -right-16 -top-16 w-40 h-40 rounded-full bg-cyan-500/10 blur-3xl" />
             <div className="absolute -left-16 -bottom-16 w-40 h-40 rounded-full bg-purple-500/10 blur-3xl" />
-
+ 
             <div className="relative z-10">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-11 h-11 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center">
                   <GraduationCap size={22} className="text-cyan-500" />
                 </div>
-
+ 
                 <div>
                   <p className="text-xs font-mono uppercase tracking-[0.24em] text-cyan-600 dark:text-cyan-400">
                     Education
@@ -290,10 +294,10 @@ export default function About() {
                   </h3>
                 </div>
               </div>
-
+ 
               <div className="relative pl-5">
                 <div className="absolute left-[5px] top-2 bottom-2 w-px bg-gradient-to-b from-cyan-500/60 via-purple-500/40 to-transparent" />
-
+ 
                 <div className="space-y-5">
                   {education.map((edu, index) => (
                     <motion.div
@@ -309,22 +313,22 @@ export default function About() {
                       className="relative"
                     >
                       <span className="absolute -left-[22px] top-1.5 w-3 h-3 rounded-full bg-gradient-to-r from-cyan-500 to-purple-600 shadow-lg shadow-cyan-500/20" />
-
+ 
                       <div className="rounded-xl border border-black/5 dark:border-white/5 bg-white/35 dark:bg-white/[0.025] px-4 py-4 hover:border-cyan-500/20 transition-colors">
                         <h4 className="text-slate-900 dark:text-white font-semibold text-sm leading-snug">
                           {edu.institution}
                         </h4>
-
+ 
                         <p className="text-slate-500 dark:text-slate-400 text-xs leading-relaxed mt-1">
                           {edu.degree}
                         </p>
-
+ 
                         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mt-3 text-[11px] font-mono text-slate-400">
                           <span className="inline-flex items-center gap-1.5">
                             <CalendarDays size={12} className="text-cyan-500" />
                             {edu.duration}
                           </span>
-
+ 
                           <span className="inline-flex items-center gap-1.5">
                             <MapPin size={12} className="text-purple-500" />
                             {edu.location}

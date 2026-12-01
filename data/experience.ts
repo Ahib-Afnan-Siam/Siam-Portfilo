@@ -1,18 +1,19 @@
 import type { Experience } from '@/types'
-
+ 
 export const EXPERIENCES: Experience[] = [
   {
     _id: '1',
     company: 'PRAN-RFL Group',
-    role: 'AI Software Engineer (Sub Assistant Manager) — MIS',
+    role: 'AI Software Engineer (Sub-Assistant Manager) — MIS',
     description:
-      'Building and deploying production-grade AI systems for enterprise analytics, recruitment intelligence, meeting automation, semantic search, and computer vision workflows used across real business environments.',
+      'Building and deploying LLM systems end to end for internal business users across management, sales, and HR: enterprise analytics, recruitment intelligence, meeting automation, and computer vision workflows.',
     responsibilities: [
-      'Built Uttoron, a natural-language-to-SQL AI assistant using FastAPI, ChromaDB, Oracle, and LLM-driven query generation for enterprise reporting.',
-      'Designed schema-aware RAG pipelines enabling real-time SQL execution and analytics over 50M+ enterprise records.',
-      'Developed Hire360, a full-stack AI recruitment intelligence platform processing 10,000+ CVs with semantic candidate search, Oracle VECTOR retrieval, and MiniLM reranking.',
-      'Designed an explainable 0–100 hybrid candidate ranking system combining vector similarity and reranker scores, reducing manual screening effort by 60%.',
-      'Engineered MeetOS, an AI meeting agent for Google Meet and Microsoft Teams using Playwright and Whisper for auto-join, participant tracking, transcription, AI summaries, and PDF report generation.',
+      'Shipped Uttoron, an NL2SQL AI assistant that lets management and sales teams query 50M+ Oracle records in plain language, cutting report turnaround from 5–6 hours to 2–3 minutes; 300+ registered users and 1,000+ queries per week.',
+      'Architected a schema-aware RAG layer (ChromaDB) over Oracle metadata, business context, and example queries, feeding an agentic pipeline: intent analysis, schema mapping, SQL generation, security validation, execution, and charting.',
+      'Implemented hybrid LLM routing (Ollama + OpenRouter) with fallbacks and query validation; measured 92.3% SQL accuracy on 1,190 test questions.',
+      'Developed Hire360, an AI recruitment platform used by a 30+ person HR team; handles 10,000+ CVs per job, cutting turnaround from 10 days to 3 days and manual screening effort by 60%.',
+      'Designed an explainable 0–100 hybrid candidate ranking system combining Oracle VECTOR search and MiniLM reranking; on a live 10,000-CV application it matched HR’s manual shortlist at 95.6% (500 shortlisted), with 100% of HR’s top-10 picks in its top 10.',
+      'Created MeetOS, an AI meeting agent for Google Meet and Microsoft Teams using Playwright and Whisper for auto-join, participant tracking, transcription, AI summaries, and PDF report generation; in active use in sales meetings, with 5,000+ spoken dialogues processed.',
       'Developed a real-time facial recognition attendance system using YOLOv8n-Face, MobileFaceNet, HRIS authentication, and live multi-camera monitoring dashboards.',
     ],
     technologies: [
@@ -24,6 +25,8 @@ export const EXPERIENCES: Experience[] = [
       'Oracle VECTOR',
       'Sentence Transformers',
       'MiniLM',
+      'Ollama',
+      'OpenRouter',
       'Playwright',
       'Whisper',
       'YOLOv8n-Face',
@@ -35,7 +38,7 @@ export const EXPERIENCES: Experience[] = [
     current: true,
     order: 1,
   },
-
+ 
   {
     _id: '2',
     company: 'PRAN-RFL Group',
@@ -45,7 +48,7 @@ export const EXPERIENCES: Experience[] = [
     responsibilities: [
       'Implemented schema-aware query generation and validation logic for an NL2SQL AI assistant, improving query accuracy and reliability.',
       'Optimized RAG pipeline performance to reduce report generation time and improve system responsiveness.',
-      'Assisted in on-premise deployment and reliability improvements for internal enterprise AI workflows.',
+      'Supported on-premise deployment and reliability improvements for internal enterprise AI workflows.',
       'Worked with Oracle-backed enterprise data systems to make reporting and analytics more accessible to business users.',
     ],
     technologies: [
@@ -64,29 +67,25 @@ export const EXPERIENCES: Experience[] = [
     current: false,
     order: 2,
   },
-
+ 
   {
     _id: '3',
     company: 'Universe IT Institute (UITI)',
-    role: 'Full Stack Engineer Intern',
+    role: 'Machine Learning Engineer Intern',
     description:
-      'Developed AI-powered and full-stack web applications, working across backend APIs, frontend interfaces, ML-powered features, and scalable application workflows.',
+      'Built and deployed a machine learning model for customer churn prediction, from model development and evaluation to a tested, containerized API service.',
     responsibilities: [
-      'Built full-stack web applications using Python, FastAPI, React, Next.js, Node.js, and PHP.',
-      'Developed and integrated REST APIs connecting frontend interfaces with backend services.',
-      'Implemented ML-powered features and frontend-backend functionalities for scalable web applications.',
-      'Worked across application logic, API integration, and UI implementation to deliver complete web solutions.',
+      'Developed a churn-prediction model (LightGBM, scikit-learn) that raised AUC from a 0.70 baseline to 0.83.',
+      'Deployed the model as a Dockerized FastAPI service with tests and documentation.',
+      'Exposed model predictions through REST APIs so other applications could consume them.',
     ],
     technologies: [
       'Python',
+      'LightGBM',
+      'Scikit-learn',
       'FastAPI',
-      'React',
-      'Next.js',
-      'Node.js',
-      'PHP',
+      'Docker',
       'REST APIs',
-      'JavaScript',
-      'MySQL',
     ],
     startDate: '2024-12',
     endDate: '2025-05',
@@ -94,3 +93,4 @@ export const EXPERIENCES: Experience[] = [
     order: 3,
   },
 ]
+ 
