@@ -62,6 +62,14 @@ const SPECIAL_BG_MAP = {
     ring:
       'absolute -right-16 -top-16 w-40 h-40 rounded-full bg-cyan-400/20 blur-3xl',
   },
+  google: {
+    overlay:
+      'bg-gradient-to-br from-amber-400/15 via-white/90 to-yellow-300/15 dark:from-amber-400/14 dark:via-slate-900/85 dark:to-yellow-300/8',
+    glow:
+      'border-amber-300/40 dark:border-amber-400/30 shadow-amber-400/10',
+    ring:
+      'absolute -right-16 -top-16 w-40 h-40 rounded-full bg-amber-400/20 blur-3xl',
+  },
 }
 
 export default function Certifications({ variant = 'full' }: CertificationsProps) {
@@ -78,11 +86,11 @@ export default function Certifications({ variant = 'full' }: CertificationsProps
         subtitle={
           variant === 'featured'
             ? 'Selected credentials spanning engineering, communication, and space science.'
-            : 'Credentials and achievements that validate my foundation in software engineering, Python, SQL, problem solving, English communication, and space science.'
+            : 'Credentials and achievements that validate my foundation in software engineering, AI agents, Python, SQL, problem solving, English communication, and space science.'
         }
       />
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div className="flex flex-wrap justify-center gap-5">
         {visibleCerts.map((cert, i) => {
           const c = COLOR_MAP[cert.color]
           const special = cert.specialBg
@@ -90,6 +98,7 @@ export default function Certifications({ variant = 'full' }: CertificationsProps
             : null
 
           const cardClassName = `group glass relative overflow-hidden rounded-2xl p-5 border border-black/5 dark:border-white/5
+            w-full md:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-2.5rem)/3)]
             hover:shadow-xl hover:scale-[1.03] transition-all duration-300 flex flex-col
             ${c.hover} ${special?.glow ?? ''}`
 

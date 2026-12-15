@@ -8,11 +8,25 @@ export interface Certification {
   credentialText?: string
   credentialId?: string
   color: 'blue' | 'orange' | 'green' | 'purple' | 'cyan' | 'gold'
-  specialBg?: 'mission' | 'ielts'
+  specialBg?: 'mission' | 'ielts' | 'google'
   featured?: boolean
 }
 
 export const CERTS: Certification[] = [
+  {
+    id: '7',
+    name: 'Engineer AI Agents with Agent Development Kit (ADK) — Skill Badge',
+    featured: true,
+    issuer: 'Google Cloud',
+    date: 'Dec 2026',
+    description:
+      "Built a functional AI agent with Google Cloud's Agent Development Kit (ADK), using agent instructions and tools to handle practical tasks.",
+    credential:
+      'https://www.credly.com/badges/1084849a-60a8-4550-9a52-d41dedad60a0/public_url',
+    credentialText: 'View Credential',
+    color: 'gold',
+    specialBg: 'google',
+  },
   {
     id: '1',
     name: 'Mission OZ 2022 — Top 5 Worldwide',
@@ -89,4 +103,3 @@ export const CERTS: Certification[] = [
     color: 'orange',
   },
 ]
-
